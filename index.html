@@ -89,7 +89,8 @@
             padding: 0.9rem 5%; z-index: 1000;
         }
 
-        .logo-container img { height: 34px; width: auto; display: block; }
+        .logo-container img { height: 20px; width: auto; display: block; }
+        @media (max-width: 600px){ .logo-container img { height: 15px; } }
 
         .nav-links a {
             text-decoration: none; color: var(--ink-dim); margin-left: 30px;
@@ -270,7 +271,7 @@
         }
 
         footer { padding: 70px 5% 40px; background: var(--void); color: var(--ink-dim); text-align: center; border-top: 1px solid var(--line); }
-        footer img { height: 30px; opacity: 0.85; }
+        footer img { height: 18px; width: auto; opacity: 0.9; }
         footer p { margin-top: 20px; font-size: 0.72rem; letter-spacing: 0.08em; font-family: 'IBM Plex Mono', monospace; }
 
         /* --- FLEET CLIENT GRID --- */
@@ -326,7 +327,7 @@
 
         <div class="hero-content">
             <span class="hero-eyebrow">Emergency Vehicle Upfitting &amp; Fleet Tech &middot; NY</span>
-            <img src="logo.png" alt="Auto Response Logo" style="width: 100%; max-width: 520px; height: auto; filter: drop-shadow(0px 4px 40px rgba(0,0,0,0.9));">
+            <img src="logo.png" alt="Auto Response Logo" style="width: 100%; max-width: 720px; height: auto; filter: drop-shadow(0px 4px 40px rgba(0,0,0,0.9));">
             <p class="hero-tag">Emergency Upfitting &bull; Dashcam &bull; Fleet Tracking</p>
             <div class="hero-buttons">
                 <a href="#work" class="btn cut">View Builds</a>
@@ -349,7 +350,6 @@
             <div class="brand-chip"><img src="ecco.png"></div>
             <div class="brand-chip"><img src="federalsignal.png"></div>
             <div class="brand-chip"><img src="soundoff.png"></div>
-            <div class="brand-chip"><img src="setina.png"></div>
 
             <div class="brand-chip"><img src="whelen.png"></div>
             <div class="brand-chip"><img src="havis.png"></div>
@@ -362,7 +362,6 @@
             <div class="brand-chip"><img src="ecco.png"></div>
             <div class="brand-chip"><img src="federalsignal.png"></div>
             <div class="brand-chip"><img src="soundoff.png"></div>
-            <div class="brand-chip"><img src="setina.png"></div>
         </div>
     </div>
 
@@ -651,30 +650,6 @@
                 </div>
                 <div class="video-overlay"><div class="play-btn"></div></div>
                 <div class="video-title">Response with Dominance</div>
-            </div> 
-            
-           <div class="video-card cut" onclick="openVideo('https://player.vimeo.com/video/1239601752')">
-                <div style="position:relative; padding-top:56.25%; pointer-events: none;">
-                    <iframe src="https://player.vimeo.com/video/1239601752?background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; top:0; left:0; width:100%; height:100%;" frameborder="0"></iframe>
-                </div>
-                <div class="video-overlay"><div class="play-btn"></div></div>
-                <div class="video-title">Response with Caliber</div>
-            </div>             
-
-           <div class="video-card cut" onclick="openVideo('https://player.vimeo.com/video/1239601754')">
-                <div style="position:relative; padding-top:56.25%; pointer-events: none;">
-                    <iframe src="https://player.vimeo.com/video/1239601754?background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; top:0; left:0; width:100%; height:100%;" frameborder="0"></iframe>
-                </div>
-                <div class="video-overlay"><div class="play-btn"></div></div>
-                <div class="video-title">Response with Innovation</div>
-            </div>             
-
-           <div class="video-card cut" onclick="openVideo('https://player.vimeo.com/video/1239604514')">
-                <div style="position:relative; padding-top:56.25%; pointer-events: none;">
-                    <iframe src="https://player.vimeo.com/video/1239604514?background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute; top:0; left:0; width:100%; height:100%;" frameborder="0"></iframe>
-                </div>
-                <div class="video-overlay"><div class="play-btn"></div></div>
-                <div class="video-title">Response with Awareness</div>
             </div>             
 
         </div>
